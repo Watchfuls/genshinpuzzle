@@ -27,7 +27,6 @@ export default function TopTabs({
         </Link>
         <div className="related-sites" aria-label="More Genshin tools">
           <a href="https://watchfuls.github.io/imaginarium-theater-planner/">Theater Planner ↗</a>
-          <a href="https://watchfuls.github.io/GenshinGraph/">Character Graph ↗</a>
         </div>
       </div>
       <div className="header-bottom">
