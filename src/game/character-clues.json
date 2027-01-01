@@ -23,6 +23,10 @@
     "weapon": "Bow",
     "region": "Mondstadt"
   },
+  "Anastasya": {
+    "weapon": "Bow",
+    "region": "Snezhnaya"
+  },
   "Arataki Itto": {
     "weapon": "Claymore",
     "region": "Inazuma"
@@ -94,6 +98,10 @@
   "Dahlia": {
     "weapon": "Sword",
     "region": "Mondstadt"
+  },
+  "Danica": {
+    "weapon": "Claymore",
+    "region": "Snezhnaya"
   },
   "Dehya": {
     "weapon": "Claymore",

@@ -1,6 +1,8 @@
 // Uses the same verified metadata as the local clues.
 export const CHARACTER_WEAPONS: Record<string, string> = {
   "Aino": "Claymore",
+  "Anastasya": "Bow",
+  "Danica": "Claymore",
   "Albedo": "Sword",
   "Alhaitham": "Sword",
   "Aloy": "Bow",

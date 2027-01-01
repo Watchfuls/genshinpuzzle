@@ -116,3 +116,22 @@ Deno.test("images are checked by content and optional edit images may be omitted
   );
   assert(image?.ext === "png");
 });
+
+Deno.test("7.3 characters accept matching weapons and use non-Temper constellation rules", () => {
+  const f = form();
+  f.set("team0", "Anastasya");
+  f.set("weapon0", "Favonius Warbow");
+  f.set("team1", "Danica");
+  f.set("weapon1", "Royal Greatsword");
+  const parsed = parseSubmission(f);
+  assert(parsed.elements[0] === "Cryo");
+  assert(parsed.elements[1] === "Electro");
+  assert(parsed.puzzle_pool === "Daily");
+  for (const slot of [0, 1]) {
+    f.set("c" + slot, "C1");
+    assert(parseSubmission(f).puzzle_pool === "Endless");
+    f.set("c" + slot, "C0");
+  }
+  f.set("weapon1", "Favonius Warbow");
+  rejects(() => parseSubmission(f));
+});

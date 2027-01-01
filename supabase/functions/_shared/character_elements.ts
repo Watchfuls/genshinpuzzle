@@ -47,6 +47,12 @@ export const CHARACTER_DATA: Record<string, CharacterData> = {
     "standard": false,
     "temper": false
   },
+  "Anastasya": {
+    "element": "Cryo",
+    "rarity": 5,
+    "standard": false,
+    "temper": false
+  },
   "Arataki Itto": {
     "element": "Geo",
     "rarity": 5,
@@ -152,6 +158,12 @@ export const CHARACTER_DATA: Record<string, CharacterData> = {
   "Dahlia": {
     "element": "Hydro",
     "rarity": 4,
+    "standard": false,
+    "temper": false
+  },
+  "Danica": {
+    "element": "Electro",
+    "rarity": 5,
     "standard": false,
     "temper": false
   },

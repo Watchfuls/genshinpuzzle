@@ -46,6 +46,12 @@ export const CHARACTER_DATA: Record<
     iconUrl: asset("/icons/characters/Amber_Icon.webp"),
     releaseDate: "2020-09-28",
   },
+  Anastasya: {
+    name: "Anastasya",
+    element: "Cryo",
+    iconUrl: asset("/icons/characters/Anastasya_Icon.webp"),
+    releaseDate: "2026-12-16",
+  },
   "Arataki Itto": {
     name: "Arataki Itto",
     element: "Geo",
@@ -153,6 +159,12 @@ export const CHARACTER_DATA: Record<
     element: "Hydro",
     iconUrl: asset("/icons/characters/Dahlia_Icon.webp"),
     releaseDate: "2025-06-18",
+  },
+  Danica: {
+    name: "Danica",
+    element: "Electro",
+    iconUrl: asset("/icons/characters/Danica_Icon.webp"),
+    releaseDate: "2026-12-16",
   },
   Dehya: {
     name: "Dehya",
